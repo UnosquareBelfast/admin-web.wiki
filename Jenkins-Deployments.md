@@ -7,5 +7,5 @@ Steps to deploy :
 - Click project "Admin Backend Multi Branch"
 - Select the environment you want to deploy and click the **PLAY** icon
 - From the drop down, select "Blue ocean' View and click on the running environment.
-- When the build has complete without errors, you'll be asked if you'd like to do the deploy. [yes/no]
+- When the build has complete without errors, you'll be asked if you'd like to do the deploy. [proceed/abort]
 - Deploy done ..
